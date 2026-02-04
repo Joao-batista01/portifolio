@@ -1,0 +1,314 @@
+*{
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Roboto', sans-serif;
+    height: 380vh;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+.nav{
+    background-color: #181818;
+    height: 80px;
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    position: sticky;
+    top: 0;
+    z-index: 9;
+   
+   
+    
+
+}
+
+.nav-list{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    margin-right: 24px;
+
+}
+.nav-list a{
+    text-decoration: none;
+    color: #DDD;
+    padding: 20px;
+    
+}
+
+.nav-list a:hover{
+    color: white;
+}
+
+/*
+Fim do Header
+*/
+
+
+
+
+/*
+Início do Main
+*/
+
+.main{
+    width: 100%;
+    background-color: #000;
+    height: calc(100vh - 80px);
+    background-image: url(./images/programador.png);
+    display: flex;
+    align-items: center;
+    padding-left: 10%;
+}
+
+.main h1{
+    color: #FFFFFF;
+    font-size: 54px;
+}
+
+.main p{
+    font-size: 24px;
+    color:#1e96FC;
+    font-style: italic;
+    margin-top: 12px;
+    margin-bottom: 34px;
+}
+
+.call-to-action{
+    cursor: pointer;
+    background-color: #FFFFFF;
+    padding: 14px;
+    border: 0;
+    border-radius: 4px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.9s;
+}
+
+.main a {
+    text-decoration: none;
+    color: #181818;
+}
+
+.call-to-action:hover{
+    transform: scale(1.1);
+
+
+}
+
+/*
+Fim da Main.
+*/
+
+/*
+Início about
+
+*/
+
+.about{
+    background-color: #FFFFFF;
+    width: 100%;
+    padding-left: 10%;
+    padding-right: 10%;
+    padding-top: 80px;
+    padding-bottom: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.about div{
+    max-width: 50%;
+    padding-right: 40px;
+}
+
+.about img{
+    max-width: 450px;
+    border-radius: 8px;
+}
+
+.about div h2 {
+    font-size: 32px;
+    margin-bottom: 16px;
+}
+
+/*
+Fim do about
+*/
+
+/*
+Início  Projetos
+*/
+
+.projects{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 0px;
+
+}
+
+.projects h2{
+    font-size: 32px;
+    margin-bottom: 8px;
+    margin-top: 20px;
+}
+
+.projects p {
+    margin-bottom: 40px;
+    font-style: italic;
+}
+
+.project-list{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 8px;
+
+}
+
+.projects img{
+    width: 22%;
+    margin-right: 0.5%;
+    margin-left: 0.5%;
+    opacity: 0.7;
+    transition: 0.5s;
+}
+
+.projects img:hover{
+    opacity: 1.0;
+}
+
+.action{
+    background-color: #181818;
+    border-radius: 8px;
+    padding: 16px 24px;
+    border: 0;
+    font-size: 18px;
+    color: #FFFFFF;
+    margin-top: 18px;
+}
+
+.action:hover{
+    cursor: pointer;
+}
+
+/*
+Fim projects
+*/
+
+
+
+
+/*
+Início Rodapé
+*/
+
+footer{
+    width: 100%;
+    background-color: #181818;
+    padding: 50px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #FFFFFF;
+    
+}
+footer  a{
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+footer p{
+    margin-left: 14px;
+}
+
+/*
+Fim rodapé
+*/
+
+/*
+RESPONSIVIDADE
+*/
+
+@media(max-width:1050px){
+    /*
+    Início Main
+    */
+    .main h1{
+        font-size: 45px;
+    }
+
+    .main p {
+        font-size:18px;
+    }
+
+    .main{
+        background: cover;
+    }
+    /*
+    FIM MAIN
+    */
+
+    /*
+    Início sobre
+    */
+    .about{
+        flex-direction: column;
+        padding-top: 80px;
+        padding-right: 0px;
+        padding-bottom: 0px;
+        padding-left: 0px;
+    }
+
+    .about div {
+        max-width: 80%;
+    }
+
+    .about div h2 {
+        font-size: 45px;
+    }
+
+    .about img{
+        width: 80%;
+        margin-top: 30px;
+    }
+    /*
+    FIM DO SOBRE
+    */
+
+    /*
+    Início project
+    */
+    .projects img{
+        width: 27.5%;
+    }
+    /*
+    Fim project
+    */
+
+    /*
+    Início Rodapé
+    */
+    footer{
+        flex-direction: column;
+    }
+
+    footer h3{
+        margin-bottom:12px;
+        font-size: 24px;
+    }
+    /*
+    Fim do Rodapé
+    */
+
+}
